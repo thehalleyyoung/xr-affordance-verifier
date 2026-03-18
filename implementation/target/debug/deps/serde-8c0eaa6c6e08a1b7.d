@@ -1,0 +1,12 @@
+/Users/halleyyoung/Documents/div/mathdivergence/pipeline_staging/xr-affordance-verifier/implementation/target/debug/deps/serde-8c0eaa6c6e08a1b7.d: /Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/halleyyoung/Documents/div/mathdivergence/pipeline_staging/xr-affordance-verifier/implementation/target/debug/build/serde-25d175ff4300ed30/out/private.rs
+
+/Users/halleyyoung/Documents/div/mathdivergence/pipeline_staging/xr-affordance-verifier/implementation/target/debug/deps/libserde-8c0eaa6c6e08a1b7.rmeta: /Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/halleyyoung/Documents/div/mathdivergence/pipeline_staging/xr-affordance-verifier/implementation/target/debug/build/serde-25d175ff4300ed30/out/private.rs
+
+/Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/halleyyoung/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/halleyyoung/Documents/div/mathdivergence/pipeline_staging/xr-affordance-verifier/implementation/target/debug/build/serde-25d175ff4300ed30/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/halleyyoung/Documents/div/mathdivergence/pipeline_staging/xr-affordance-verifier/implementation/target/debug/build/serde-25d175ff4300ed30/out

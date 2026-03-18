@@ -1,0 +1,2 @@
+optimization::_::<impl Deserialize<'de> for optimization::BudgetAllocation>::deserialize::__Field
+optimization::_::<impl Deserialize<'de> for optimization::RegionAllocation>::deserialize::__Field
